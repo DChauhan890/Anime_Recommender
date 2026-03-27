@@ -4,6 +4,7 @@ from utils.common_functions import read_yaml
 from src.logger import get_logger
 from src.custom_exception import CustomException
 
+# Initialize logger
 logger = get_logger(__name__)
 
 class BaseModel:
